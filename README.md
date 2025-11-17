@@ -37,6 +37,8 @@
 
         verificar se está rodando:
         docker ps
+
+![Subindo o primeiro container](./desafio2/Subindo_primeiro_container_postgres1.png)
     
     3. Criar a tabela:
         Entrei no banco:
@@ -70,6 +72,8 @@
 
         \q
 
+![Criando o banco de dados](./desafio2/criacao_bd.png)
+
     4. Removi o container mas mantendo o volume:
 
         docker stop postgres1
@@ -78,6 +82,8 @@
         Chequei se o volume permaneceu:
 
         docker volume ls
+
+![Removendo o container](./desafio2/remocao_container.png)
     
     5. Subi o segundo container, postgres2, usando o mesmo volume:
 
@@ -105,5 +111,7 @@
         1 | Maria Silva | maria@inventado.com
         2 | João Souza  | joao@inventado.com
         3 | Ana Costa   | ana@inventado.com
+
+![Checando a persistencia dos dados](./desafio2/persistencia_dados.png)
 
 
