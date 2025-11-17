@@ -23,7 +23,7 @@
         e para verificar:
         docker volume ls
 
-        ![Criando o volume](./desafio2/criacao_volume.png)
+![Criando o volume](./desafio2/criacao_volume.png)
 
     2. Para subir o primeiro container (postgres1):
 
