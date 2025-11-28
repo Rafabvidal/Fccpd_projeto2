@@ -83,10 +83,10 @@ environment:
 
  Testando aplicação:
 
-![Testando aplicação](./desafio3/TesteandoNoNavegador.png)
+![Testando aplicação](./TesteandoNoNavegador.png)
 
-![Testando aplicação](./desafio3/TesteandoNoNavegador2.png)
+![Testando aplicação](./TesteandoNoNavegador2.png)
 
-![docker compose ps](./desafio3/dockerPs.png)
+![docker compose ps](./dockerPs.png)
 
-![Postgres](./desafio3/Postgres.png)
+![Postgres](./Postgres.png)

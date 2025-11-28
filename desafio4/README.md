@@ -70,12 +70,12 @@ docker-compose up --build
  - Microsserviço A
     curl http://localhost:5003/users
 
-    ![Curl A](./desafio4/Curl_A.png)
+    ![Curl A](./Curl_A.png)
 
 - Microsserviço B
     curl http://localhost:5002/report
 
-    ![Curl B](./desafio4/Curl_B.png)
+    ![Curl B](./Curl_B.png)
 
 
-![docker ps](./desafio4/docker_ps4.png)
+![docker ps](./docker_ps4.png)
