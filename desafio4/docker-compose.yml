@@ -1,0 +1,26 @@
+version: "3.9"
+
+services:
+  service-a:
+    build: ./service-a
+    container_name: desafio4_service_a
+    ports:
+      - "5000:5000"
+    networks:
+      - desafio4_net
+
+  service-b:
+    build: ./service-b
+    container_name: desafio4_service_b
+    ports:
+      - "5001:5001"
+    environment:
+      - SERVICE_A_URL=http://service-a:5000/users
+    depends_on:
+      - service-a
+    networks:
+      - desafio4_net
+
+networks:
+  desafio4_net:
+    driver: bridge
