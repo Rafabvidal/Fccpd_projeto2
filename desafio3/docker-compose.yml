@@ -1,0 +1,48 @@
+version: "3.8"
+
+services:
+  db:
+    image: postgres:16
+    container_name: desafio3_db
+    environment:
+      POSTGRES_DB: desafio3_db
+      POSTGRES_USER: rafae
+      POSTGRES_PASSWORD: admin
+    volumes:
+      - pgdata_desafio3:/var/lib/postgresql/data
+    networks:
+      - desafio3_net
+
+  cache:
+    image: redis:7-alpine
+    container_name: desafio3_cache
+    command: ["redis-server", "--appendonly", "yes"]
+    volumes:
+      - redisdata_desafio3:/data
+    networks:
+      - desafio3_net
+
+  web:
+    build: ./web
+    container_name: desafio3_web
+    ports:
+      - "8080:5000"
+    environment:
+      POSTGRES_HOST: db
+      POSTGRES_DB: desafio3_db
+      POSTGRES_USER: rafae
+      POSTGRES_PASSWORD: admin
+      REDIS_HOST: cache
+      REDIS_PORT: 6379
+    depends_on:
+      - db
+      - cache
+    networks:
+      - desafio3_net
+
+networks:
+  desafio3_net:
+
+volumes:
+  pgdata_desafio3:
+  redisdata_desafio3:

@@ -7,7 +7,7 @@ app = Flask(__name__)
 @app.route("/")
 def ping():
     return jsonify({
-        "message": "Hello from server!",
+        "message": "Oi, quem fala é o servidor do Desafio 1!",
         "time": datetime.utcnow().isoformat(),
         "host": socket.gethostname()
     })
