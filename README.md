@@ -36,4 +36,35 @@
 
   2. Encerrar os serviços 
     docker compose down -v
-        
+
+## DESAFIO 4
+
+  Para rodar:
+  docker-compose up --build
+ 
+ Para testar:
+ - Microsserviço A
+    curl http://localhost:5003/users
+
+- Microsserviço B
+    curl http://localhost:5002/report
+
+
+## DESAFIO 5
+
+1. Build das imagens:
+  docker compose build
+
+2. Subir os containers:
+  docker compose up
+
+Em outro terminal:
+3. Testes:
+  curl http://localhost:8080/health
+
+  curl http://localhost:8080/users
+
+  curl http://localhost:8080/orders
+
+4. Para parar:
+  docker compose down
